@@ -1,0 +1,7 @@
+com/jobseekercopilot/locationgateway/client/PostcodeIoClient.class
+com/jobseekercopilot/locationgateway/client/PostcodeIoClient$PostcodeIoLocation.class
+com/jobseekercopilot/locationgateway/model/Location.class
+com/jobseekercopilot/locationgateway/service/LocationService.class
+com/jobseekercopilot/locationgateway/controller/LocationController.class
+com/jobseekercopilot/locationgateway/LocationGatewayApplication.class
+com/jobseekercopilot/locationgateway/model/LocationResponse.class
